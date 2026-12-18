@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Education</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script src="deck.js" defer></script>
+</head>
+<body>
+  <div class="deck">
+    <main aria-live="polite" aria-atomic="true">
+      <section id="education">
+        <h1>Education</h1>
+        <ul class="experience">
+          <li>
+            <div class="logos"><img src="media/logos/msu.png" alt=""></div>
+            <h2>MSU</h2><small>BSc</small>
+            <p>Theoretical physics and string theory</p>
+          </li>
+          <li>
+            <div class="logos pair"><img src="media/logos/hse.png" alt=""><img src="media/logos/skoltech.png" alt=""></div>
+            <h2>HSE &amp; Skoltech</h2><small>MSc</small>
+            <p>Mathematics in machine learning</p>
+          </li>
+          <li>
+            <div class="logos"><img class="wide" src="media/logos/ysda.png" alt=""></div>
+            <h2>YSDA</h2><small>MSc</small>
+            <p>ML and deep learning development</p>
+          </li>
+        </ul>
+      </section>
+
+      <section id="career" hidden>
+        <h1>Career path</h1>
+        <ul class="experience">
+          <li>
+            <div class="logos"><img src="media/logos/yandex.png" alt=""></div>
+            <h2>Yandex</h2><small>1 year</small>
+            <p>Classical ML/RecSys and analytics for AdTech</p>
+          </li>
+          <li>
+            <div class="logos"><img class="wide" src="media/logos/saic.png" alt=""></div>
+            <h2>SAIC</h2><small>3 years</small>
+            <p>Computer vision, 3D reconstruction and human avatars</p>
+          </li>
+          <li>
+            <div class="logos"><img src="media/logos/tii.png" alt=""></div>
+            <h2>TII <span>Abu Dhabi</span></h2><small>1 year</small>
+            <p>Computer vision, video understanding and multimodal foundation models</p>
+          </li>
+          <li>
+            <div class="logos"><img src="media/logos/airi.png" alt=""></div>
+            <h2>AIRI</h2><small>3 years</small>
+            <p>Simulation, Spatial AI and Physical AI</p>
+          </li>
+        </ul>
+      </section>
+
+      <section id="projects" hidden>
+        <div>
+          <h1>Selected projects</h1>
+          <ol>
+            <li>RoboBenchMart</li>
+            <li>VLA Arena</li>
+            <li>Real2Gym</li>
+          </ol>
+        </div>
+        <img src="media/stills/robot.png" alt="Blue wireframe of the V3.0 Alpha robot">
+      </section>
+
+      <section id="robobenchmart" hidden>
+        <div class="project-title">
+          <h1>RoboBenchMart</h1>
+          <p class="mono">Equal contributor · Team of 3</p>
+        </div>
+        <p class="lead">Simulated benchmark for evaluating robot policies in supermarkets, retail stores, darkstores and large scale data-collection.</p>
+        <div class="demos">
+          <div class="clip" data-speed="1.5×">
+            <video muted loop playsinline controls preload="none" src="media/video/mart-1-loop.mp4" poster="media/stills/mart-1.jpg" aria-label="Robot in a simulated supermarket, 1.5 times speed"></video>
+          </div>
+          <video muted loop playsinline controls preload="none" src="media/video/mart-2.mp4" poster="media/stills/mart-2.jpg" aria-label="First-person VR grasping"></video>
+          <div class="clip" data-speed="6.6×">
+            <video muted loop playsinline controls preload="none" src="media/video/mart-3-loop.mp4" poster="media/stills/mart-3.jpg" aria-label="Live VR teleoperation demonstration, 6.6 times speed"></video>
+          </div>
+        </div>
+        <h2 class="contribution-title">My responsibilities and contribution</h2>
+        <ul class="highlights">
+          <li><strong>300+ assets</strong> optimized for simulated manipulation</li>
+          <li><strong>RL policies</strong> for complex grasping and whole-body control</li>
+          <li><strong>VR teleoperation</strong> across robots and interfaces</li>
+          <li><strong>Sim-to-real</strong> visual augmentation with generative models</li>
+        </ul>
+      </section>
+
+      <section id="vla-arena" hidden>
+        <div class="project-title">
+          <h1>VLA Arena</h1>
+          <p class="mono">Project owner &amp; lead contributor · Team of 4</p>
+        </div>
+        <p class="lead">A web-based preference benchmark and large-scale data collection platform. Users connect their low-cost robots or choose a simulated scene and compare how different VLAs control them.</p>
+        <div class="demos arena">
+          <img src="media/stills/arena-interface.jpg" alt="VLA Arena real-robot experiment page">
+          <div class="clip" data-speed="1.1×">
+            <video muted loop playsinline controls preload="none" src="media/video/arena-sim.mp4" poster="media/stills/arena-sim.jpg" aria-label="Side-by-side VLA comparison in simulation, 1.1 times speed"></video>
+          </div>
+          <div class="clip" data-speed="13.5×">
+            <video muted loop playsinline controls preload="none" src="media/video/arena-real.mp4" poster="media/stills/arena-real.jpg" aria-label="VLA evaluation on a real robot, 13.5 times speed"></video>
+          </div>
+        </div>
+        <h2 class="contribution-title">My responsibilities and contribution</h2>
+        <ul class="highlights">
+          <li><strong>Collected data</strong> and fine-tuned π0.5, SmolVLA and FlowerVLA using 2×8 H100</li>
+          <li><strong>Built the frontend</strong> for comparing robot behavior, with both sim and robot adapters</li>
+          <li><strong>Implemented the infrastructure</strong> for serving VLA models efficiently</li>
+          <li><strong>Ran evaluations</strong> across VLA models</li>
+        </ul>
+      </section>
+
+      <section id="real2gym" hidden>
+        <div class="project-title">
+          <h1>Real2Gym</h1>
+          <p class="mono">Project owner &amp; lead contributor · Team of 6</p>
+        </div>
+        <p class="lead">Turn scans of real spaces into simulation-ready scenes and Gym environments with photorealistic observations and rich physical properties (contact forces, articulations) for a lower sim2real gap.</p>
+        <div class="demos gym">
+          <video muted loop playsinline controls preload="none" src="media/video/gym-reconstruction.mp4" poster="media/stills/gym-reconstruction.jpg" aria-label="Real2Gym scene reconstruction"></video>
+          <video muted loop playsinline controls preload="none" src="media/video/gym-shelf.mp4" poster="media/stills/gym-shelf.jpg" aria-label="SberShop shelf scene"></video>
+          <div class="stills">
+            <button aria-label="Enlarge point cloud scan"><img src="media/stills/gym-scan.jpg" alt="Point cloud scan of an indoor space"></button>
+            <button aria-label="Enlarge before and after comparison"><img src="media/stills/gym-comparison.jpg" alt="Three camera views before and after processing"></button>
+          </div>
+        </div>
+        <h2 class="contribution-title">My responsibilities and contribution</h2>
+        <ul class="highlights">
+          <li><strong>4 successful Real2Sim2Real transfers</strong> (4 scenarios ranging from tabletop to mobile manipulator, where SR&gt;50% was achieved using code-as-policy)</li>
+          <li><strong>Found B2B partners</strong> for Real2Gym</li>
+          <li><strong>Built a software factory</strong> for rapid prototyping and automated quality assessment</li>
+          <li><strong>Enabled the use of low-cost local models</strong></li>
+        </ul>
+      </section>
+
+      <section id="activities" hidden>
+        <h1>Other projects and activities</h1>
+        <div class="activities">
+          <figure>
+            <video muted loop playsinline controls preload="none" src="media/video/teaching.mp4" poster="media/stills/teaching.jpg" aria-label="Teaching the AI4Robo course"></video>
+            <figcaption><span>AI4Robo course, taught 230 people modern robotics</span> <small>1×</small></figcaption>
+          </figure>
+          <figure>
+            <video muted loop playsinline controls preload="none" src="media/video/gifts.mp4" poster="media/stills/gifts.jpg" aria-label="UR10e hackathon for students"></video>
+            <figcaption><span>Conducted UR10e hackathon for my students</span> <small>2.6×</small></figcaption>
+          </figure>
+          <figure>
+            <video muted loop playsinline controls preload="none" src="media/video/conveyor.mp4" poster="media/stills/conveyor.jpg" aria-label="Warehouse conveyor simulation"></video>
+            <figcaption><span>Simulated conveyor belt in a warehouse, trained control policies, won $15k at Ozon RoboCup</span> <small>1.6×</small></figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="proposal" hidden>
+        <h1>What I propose to work on</h1>
+        <div class="proposals">
+          <article>
+            <video muted loop playsinline controls preload="none" src="media/video/proposal-groceries.mp4" poster="media/stills/proposal-groceries.jpg" aria-label="Robot unpacking groceries"></video>
+            <h2>Bimanual manipulation and whole-body control</h2>
+            <p>Replicate the π1 pipeline for long-horizon tasks and enhance it with on-the-robot and simulation RL post-training (KinetIQ Ascend-style), which the original π1 glosses over.</p>
+          </article>
+          <article>
+            <video muted loop playsinline controls preload="none" src="media/video/proposal-manufacturing.mp4" poster="media/stills/proposal-manufacturing.jpg" aria-label="Sim-to-real work in manufacturing"></video>
+            <h2>Real2Sim at scale</h2>
+            <p>Build a pipeline that turns real environments into simulations for supervised data mining, RL training and testing, which is important for rapid development of B2B demos and PoCs.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+    <dialog id="detail" aria-label="Enlarged image">
+      <button aria-label="Close enlarged image">×</button>
+      <img alt="">
+    </dialog>
+
+    <footer>
+      <div class="progress mono" aria-label="Slide number">
+        <span id="current">01</span><div class="track"></div><span>08</span>
+      </div>
+      <nav aria-label="Presentation controls">
+        <button id="fullscreen" title="Toggle fullscreen (F)" aria-label="Toggle fullscreen">
+          <svg viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></svg>
+        </button>
+        <button id="prev" title="Previous slide (←)" aria-label="Previous slide">
+          <svg viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7"/></svg>
+        </button>
+        <button id="next" title="Next slide (→)" aria-label="Next slide">
+          <svg viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></svg>
+        </button>
+      </nav>
+    </footer>
+  </div>
+</body>
+</html>
